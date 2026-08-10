@@ -4,9 +4,6 @@ A deep learning model that classifies dermatoscopic skin lesion images into 7 di
 
 **⚠️ Research and educational prototype only. Not validated for clinical or diagnostic use.**
 
-## Live Demo
-[Link to live demo, if available — otherwise: "Live demo available on request; run locally via app.py"]
-
 ## Project Overview
 This project fine-tunes a pretrained EfficientNet-B0 model on the HAM10000 dataset (10,015 real dermatoscopic images) to classify skin lesions into 7 categories. Because a missed melanoma diagnosis carries far more real-world risk than a false alarm on a benign lesion, this project prioritizes **melanoma recall** as the key metric, not just overall accuracy — and is transparent about where the model still falls short.
 
@@ -45,6 +42,3 @@ The fine-tuned model is publicly available on Hugging Face:
 
 ## Limitations
 This model is not validated for clinical use and should never replace professional medical evaluation. Melanoma recall (65%) remains the model's most significant limitation despite deliberate mitigation efforts. Full discussion of limitations and responsible use is available in the project report.
-
-## Author
-Muhammad Sheheryar Khan — [LinkedIn](your-linkedin-url) | [GitHub](https://github.com/M-Sheheryar-khan)
