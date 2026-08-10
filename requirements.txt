@@ -1,0 +1,8 @@
+gradio
+torch
+torchvision
+timm
+pillow
+numpy
+huggingface_hub
+grad-cam
